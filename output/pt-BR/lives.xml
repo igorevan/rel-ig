@@ -6,4 +6,19 @@
     abordam tanto o contexto negocial quanto técnico do modelo. Os vídeos cobrem detalhadamente as etapas de
     credenciamento, APIs, homologação, além de aprofundar nos modelos informacional e computacional, na montagem dos
     Bundles e em dicas gerais e orientações para a implementação. </p>
+
+  <a name="live1"> </a>
+  <h4>
+    <a href="https://www.youtube.com/live/AAs6JfVDz5k?si=do3NZV2aL30shvjG">Live do REL (15/12/2022)</a>
+  </h4>
+  <p>A live técnica apresenta a última versão do modelo de Resultado de Exames Laboratoriais (REL) da RNDS.</p>
+
+  <div>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/AAs6JfVDz5k?origin=https://fhir.saude.gov.br"
+      title="YouTube video player" frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen">
+    </iframe>
+  </div>
+
 </div>
