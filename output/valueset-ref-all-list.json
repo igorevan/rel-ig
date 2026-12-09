@@ -11,9 +11,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.141"],
     "uses" : {
     },
-    "StructureDefinition-BRCondicaoSaude.html" : "Condição de Saúde",
+    "StructureDefinition-BRAmostraBiologica-1.0.html" : "Amostra Biológica",
     "StructureDefinition-BRDiagnosticoLaboratorioClinico-3.2.1.html" : "Diagnóstico em Laboratório Clínico",
-    "StructureDefinition-BRAmostraBiologica-1.0.html" : "Amostra Biológica"
+    "StructureDefinition-BRCondicaoSaude.html" : "Condição de Saúde"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/composition-attestation-mode",
@@ -181,9 +181,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.45"],
     "uses" : {
     },
-    "StructureDefinition-BRCondicaoSaude.html" : "Condição de Saúde",
-    "StructureDefinition-BRDiagnosticoLaboratorioClinico-3.2.1.html" : "Diagnóstico em Laboratório Clínico",
     "StructureDefinition-BRAmostraBiologica-1.0.html" : "Amostra Biológica",
+    "StructureDefinition-BRDiagnosticoLaboratorioClinico-3.2.1.html" : "Diagnóstico em Laboratório Clínico",
+    "StructureDefinition-BRCondicaoSaude.html" : "Condição de Saúde",
     "StructureDefinition-BRResultadoExameLaboratorial-3.2.1.html" : "Resultado de Exame Laboratorial"
   },
   {
@@ -198,9 +198,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.57"],
     "uses" : {
     },
-    "StructureDefinition-BRCondicaoSaude.html" : "Condição de Saúde",
-    "StructureDefinition-BRDiagnosticoLaboratorioClinico-3.2.1.html" : "Diagnóstico em Laboratório Clínico",
     "StructureDefinition-BRAmostraBiologica-1.0.html" : "Amostra Biológica",
+    "StructureDefinition-BRDiagnosticoLaboratorioClinico-3.2.1.html" : "Diagnóstico em Laboratório Clínico",
+    "StructureDefinition-BRCondicaoSaude.html" : "Condição de Saúde",
     "StructureDefinition-BRResultadoExameLaboratorial-3.2.1.html" : "Resultado de Exame Laboratorial"
   },
   {
@@ -215,9 +215,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
-    "StructureDefinition-BRCondicaoSaude.html" : "Condição de Saúde",
-    "StructureDefinition-BRDiagnosticoLaboratorioClinico-3.2.1.html" : "Diagnóstico em Laboratório Clínico",
     "StructureDefinition-BRAmostraBiologica-1.0.html" : "Amostra Biológica",
+    "StructureDefinition-BRDiagnosticoLaboratorioClinico-3.2.1.html" : "Diagnóstico em Laboratório Clínico",
+    "StructureDefinition-BRCondicaoSaude.html" : "Condição de Saúde",
     "StructureDefinition-BRResultadoExameLaboratorial-3.2.1.html" : "Resultado de Exame Laboratorial"
   },
   {
@@ -359,8 +359,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.27"],
     "uses" : {
     },
-    "StructureDefinition-BRCondicaoSaude.html" : "Condição de Saúde",
     "StructureDefinition-BRDiagnosticoLaboratorioClinico-3.2.1.html" : "Diagnóstico em Laboratório Clínico",
+    "StructureDefinition-BRCondicaoSaude.html" : "Condição de Saúde",
     "StructureDefinition-BRResultadoExameLaboratorial-3.2.1.html" : "Resultado de Exame Laboratorial"
   },
   {

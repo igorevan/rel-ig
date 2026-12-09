@@ -2,7 +2,7 @@
   <id value="BRNomeExameGAL" />
   <language value="pt-BR" />
   <url value="http://www.saude.gov.br/fhir/r4/CodeSystem/BRNomeExameGAL" />
-  <version value="2.1" />
+  <version value="2.2" />
   <name value="BRNomeExameGAL" />
   <title value="Exames do GAL" />
   <status value="active" />
@@ -252,5 +252,137 @@
   <concept>
     <code value="COTSA" />
     <display value="Cólera, Teste de Sensibilidade" />
+  </concept>
+  <concept>
+    <code value="HEAAG" />
+    <display value="Hepatite A, Anti HAV - IgG" />
+  </concept>
+  <concept>
+    <code value="HEAAM" />
+    <display value="Hepatite A, Anti HAV - IgM" />
+  </concept>
+  <concept>
+    <code value="HEAAT" />
+    <display value="Hepatite A, Anti HAV - Total" />
+  </concept>
+  <concept>
+    <code value="HEAAB" />
+    <display value="Hepatite A, Biologia Molecular" />
+  </concept>
+  <concept>
+    <code value="GENHAV" />
+    <display value="Hepatite A, genotipagem de HAV" />
+  </concept>
+  <concept>
+    <code value="HEAQT" />
+    <display value="Hepatite A, pesquisa quantitativa do RNA HAV" />
+  </concept>
+  <concept>
+    <code value="HEBGG" />
+    <display value="Hepatite B, Anti HBc - IgG" />
+  </concept>
+  <concept>
+    <code value="HEBGM" />
+    <display value="Hepatite B, Anti HBc - IgM" />
+  </concept>
+  <concept>
+    <code value="HEBTO" />
+    <display value="Hepatite B, Anti HBc Total" />
+  </concept>
+  <concept>
+    <code value="HEBBE" />
+    <display value="Hepatite B, Anti HBe" />
+  </concept>
+  <concept>
+    <code value="HEBBS" />
+    <display value="Hepatite B, Anti HBs" />
+  </concept>
+  <concept>
+    <code value="HEGHBV" />
+    <display value="Hepatite B, Genotipagem de HBV" />
+  </concept>
+  <concept>
+    <code value="HEBEA" />
+    <display value="Hepatite B, HBeAg" />
+  </concept>
+  <concept>
+    <code value="HEBSA" />
+    <display value="Hepatite B, HBsAg" />
+  </concept>
+  <concept>
+    <code value="MRHBV" />
+    <display value="Hepatite B, Mutação de Resistência às Drogas" />
+  </concept>
+  <concept>
+    <code value="HEBQT" />
+    <display value="Hepatite B, Pesquisa quantitativa do DNA HBV" />
+  </concept>
+  <concept>
+    <code value="GENHCV" />
+    <display value="Genotipagem do vírus da hepatite C (VHC)" />
+  </concept>
+  <concept>
+    <code value="HECCV" />
+    <display value="Hepatite C, Anti HCV" />
+  </concept>
+  <concept>
+    <code value="HECAVI" />
+    <display value="Hepatite C, Anti-HCV Avidez" />
+  </concept>
+  <concept>
+    <code value="HECQT" />
+    <display value="Hepatite C, Pesquisa quantitativa do RNA HCV" />
+  </concept>
+  <concept>
+    <code value="HEDDG" />
+    <display value="Hepatite D, Anti HDV -IgG" />
+  </concept>
+  <concept>
+    <code value="HEDDM" />
+    <display value="Hepatite D, Anti HDV -IgM" />
+  </concept>
+  <concept>
+    <code value="HEDDT" />
+    <display value="Hepatite D, Anti HDV Total" />
+  </concept>
+  <concept>
+    <code value="HEDDB" />
+    <display value="Hepatite D, Biologia Molecular" />
+  </concept>
+  <concept>
+    <code value="HEDQT" />
+    <display value="Hepatite D, pesquisa quantitativa do RNA HDV" />
+  </concept>
+  <concept>
+    <code value="HEEGG" />
+    <display value="Hepatite E, Anti HEV - IgG" />
+  </concept>
+  <concept>
+    <code value="HEEGM" />
+    <display value="Hepatite E, Anti HEV - IgM" />
+  </concept>
+  <concept>
+    <code value="HEEHV" />
+    <display value="Hepatite E, HEV" />
+  </concept>
+  <concept>
+    <code value="HEEQT" />
+    <display value="Hepatite E, pesquisa quantitativa do RNA HEV" />
+  </concept>
+  <concept>
+    <code value="HIV" />
+    <display value="HIV" />
+  </concept>
+  <concept>
+    <code value="HIVSOR" />
+    <display value="HIV - Sorologia" />
+  </concept>
+  <concept>
+    <code value="HIVTRI" />
+    <display value="HIV Teste Rápido 1" />
+  </concept>
+  <concept>
+    <code value="HIVTII" />
+    <display value="HIV Teste Rápido 2" />
   </concept>
 </CodeSystem>

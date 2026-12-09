@@ -25,7 +25,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   "title" : "Exames LOINC",
   "status" : "active",
   "experimental" : false,
-  "date" : "2020-04-29T20:29:49.3397125+00:00",
+  "date" : "2026-12-07T14:30:49.3397125+00:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
@@ -1773,6 +1773,534 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
     "designation" : [{
       "language" : "en",
       "value" : "Vibrio sp identified in Specimen by Organism specific culture"
+    }]
+  },
+  {
+    "code" : "107034-1",
+    "display" : "Células CD4+CD8+/Células na amostra por citometria de fluxo (FC)",
+    "designation" : [{
+      "language" : "en",
+      "value" : "CD4+CD8+ cells/Cells in Specimen by Flow cytometry (FC)"
+    }]
+  },
+  {
+    "code" : "42358-2",
+    "display" : "HLA-B*57:01 [Presença] na amostra",
+    "designation" : [{
+      "language" : "en",
+      "value" : "HLA-B*57:01 [Presence] in Specimen"
+    }]
+  },
+  {
+    "code" : "33866-5",
+    "display" : "Anticorpo contra HIV 1 [Presença] no sangue capilar por imunoensaio rápido",
+    "designation" : [{
+      "language" : "en",
+      "value" : "HIV 1 Ab [Presence] in Capillary blood by Immunoassay"
+    }]
+  },
+  {
+    "code" : "31201-7",
+    "display" : "Anticorpo contra HIV 1+2 [Presença] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "HIV 1+2 Ab [Presence] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "31073-0",
+    "display" : "Anticorpo com padrão de banda contra o HIV 2 [Interpretação] no soro por imunoblot",
+    "designation" : [{
+      "language" : "en",
+      "value" : "HIV 2 Ab band pattern [Interpretation] in Serum by Immunoblot"
+    }]
+  },
+  {
+    "code" : "13499-9",
+    "display" : "Anticorpo com padrão de banda contra o HIV 1 [Interpretação] no soro por imunoblot",
+    "designation" : [{
+      "language" : "en",
+      "value" : "HIV 1 Ab band pattern [Interpretation] in Serum by Immunoblot"
+    }]
+  },
+  {
+    "code" : "40732-0",
+    "display" : "Anticorpo IgG HIV 1 [Presença] no soro por imunoblot",
+    "designation" : [{
+      "language" : "en",
+      "value" : "HIV 1 IgG Ab [Presence] in Serum by Immunoblot"
+    }]
+  },
+  {
+    "code" : "33806-1",
+    "display" : "Anticorpo IgG HIV 2 [Presença] no soro por imunoblot",
+    "designation" : [{
+      "language" : "en",
+      "value" : "HIV 2 IgG Ab [Presence] in Serum by Immunoblot"
+    }]
+  },
+  {
+    "code" : "44871-2",
+    "display" : "DNA proviral do HIV 1 [Presença] no sangue por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "HIV 1 proviral DNA [Presence] in Blood by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "81122-4",
+    "display" : "Gene da transcriptase reversa e da protease do RNA do HIV-1 [Sequência de nucleotídeos] no soro, plasma ou sangue por sequenciamento",
+    "designation" : [{
+      "language" : "en",
+      "value" : "HIV 1 RNA reverse transcriptase and protease gene [Nucleotide sequence] in Serum, Plasma or Blood by Sequencing"
+    }]
+  },
+  {
+    "code" : "49890-7",
+    "display" : "RNA do HIV 1 [Log #/volume] (carga viral) na amostra por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "HIV 1 RNA [Log #/volume] (viral load) in Specimen by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "50790-5",
+    "display" : "Tropismo do RNA do HIV 1 [Identificador]",
+    "designation" : [{
+      "language" : "en",
+      "value" : "HIV 1 RNA tropism [Identifier]"
+    }]
+  },
+  {
+    "code" : "13951-9",
+    "display" : "Anticorpo contra o Vírus da Hepatite A [Presença] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis A virus Ab [Presence] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "5183-9",
+    "display" : "Anticorpo contra o Vírus da Hepatite A [Unidades/volume] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis A virus Ab [Units/volume] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "40724-7",
+    "display" : "Anticorpo IgG contra o Vírus da Hepatite A [Presença] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis A virus IgG Ab [Presence] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "5179-7",
+    "display" : "Anticorpo IgG contra o Vírus da Hepatite A [Unidades/volume] no soro, por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis A virus IgG Ab [Units/volume] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "13950-1",
+    "display" : "Anticorpo IgM contra o Vírus da Hepatite A [Presença] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis A virus IgM Ab [Presence] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "5181-3",
+    "display" : "Anticorpo IgM contra o Vírus da Hepatite A [Unidades/volume] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis A virus IgM Ab [Units/volume] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "89373-5",
+    "display" : "Genótipo do Vírus da Hepatite A em amostra por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis A virus genotype in Specimen by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "97523-5",
+    "display" : "RNA do Vírus da Hepatite A [Presença] em amostra por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis A virus RNA [Presence] in Specimen by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "5193-8",
+    "display" : "Anticorpo contra o antígeno de superfície do Vírus da Hepatite B [Unidades/volume] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus surface Ab [Units/volume] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "13953-5",
+    "display" : "Anticorpo contra o antígeno e do Vírus da Hepatite B [Presença] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus e Ab [Presence] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "5189-6",
+    "display" : "Anticorpo contra o antígeno e do Vírus da Hepatite B [unidades/volume] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus e Ab [Units/volume] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "13952-7",
+    "display" : "Anticorpo contra o core do Vírus da Hepatite B [Presença] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus core Ab [Presence] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "106938-4",
+    "display" : "Anticorpo contra o core do Vírus da Hepatite B [Unidades/volume] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus core Ab [Units/volume] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "40725-4",
+    "display" : "Anticorpo IgG contra o core do Vírus da Hepatite B [Presença] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus core IgG Ab [Presence] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "13919-6",
+    "display" : "Anticorpo IgG contra o core do Vírus da Hepatite B [unidades/volume] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus core IgG Ab [Units/volume] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "24113-3",
+    "display" : "Anticorpo IgM contra o core do Vírus da Hepatite B [Presença] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus core IgM Ab [Presence] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "5185-4",
+    "display" : "Anticorpo IgM contra o core do Vírus da Hepatite B [Unidades/volume] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus core IgM Ab [Units/volume] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "5196-1",
+    "display" : "Antígeno de superfície do Vírus da Hepatite B [Presença] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus surface Ag [Presence] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "75410-1",
+    "display" : "Antígeno de superfície do Vírus da Hepatite B [Presença] no soro, plasma ou sangue por imunoensaio rápido",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus surface Ag [Presence] in Serum, Plasma or Blood by Rapid immunoassay"
+    }]
+  },
+  {
+    "code" : "49600-0",
+    "display" : "DNA do Vírus da Hepatite B [unidades logarítmicas/volume] (carga viral) na amostra, por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus DNA [log units/volume] (viral load) in Specimen by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "32366-7",
+    "display" : "Genótipo do Vírus da Hepatite B [Identificador] no soro ou plasma por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus genotype [Identifier] in Serum or Plasma by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "104995-6",
+    "display" : "Genótipo do Vírus da Hepatite B [Identificador] no soro ou plasma por sequenciamento",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus genotype [Identifier] in Serum or Plasma by Sequencing"
+    }]
+  },
+  {
+    "code" : "49883-2",
+    "display" : "Painel de resistência ao Vírus da Hepatite B pelo método Genotype",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus resistance panel by Genotype method"
+    }]
+  },
+  {
+    "code" : "33633-9",
+    "display" : "TAG pré-core do Vírus da Hepatite B [Presença] no soro por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B virus precore TAG [Presence] in Serum by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "43279-9",
+    "display" : "Vírus da Hepatite B YMDD [Presença] no soro ou plasma por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis B Virus YMDD [Presence] in Serum or Plasma by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "24011-9",
+    "display" : "Anticorpo com Padrão de bandas contra Vírus da Hepatite C [Interpretação] no soro por imunoblot",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis C virus Ab band pattern [Interpretation] in Serum by Immunoblot"
+    }]
+  },
+  {
+    "code" : "13955-0",
+    "display" : "Anticorpo contra o Vírus da Hepatite C [Presença] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis C virus Ab [Presence] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "72376-7",
+    "display" : "Anticorpo contra o Vírus da Hepatite C [Presença] no soro, plasma ou sangue por imunoensaio rápido",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis C virus Ab [Presence] in Serum, Plasma or Blood by Rapid immunoassay"
+    }]
+  },
+  {
+    "code" : "5198-7",
+    "display" : "Anticorpo contra o Vírus da Hepatite C [Unidades/volume] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis C virus Ab [Units/volume] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "48575-5",
+    "display" : "Genótipo do Vírus da Hepatite C [Identificador] na amostra por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis C virus genotype [Identifier] in Specimen by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "92731-9",
+    "display" : "Genótipo do Vírus da Hepatite C no soro ou no plasma por sequenciamento",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis C virus genotype in Serum or Plasma by Sequencing"
+    }]
+  },
+  {
+    "code" : "82380-7",
+    "display" : "Mutações detectadas no gene NS5a do genótipo 1 do vírus da hepatite C [Identificador]",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis C virus genotype 1 NS5a gene mutations detected [Identifier]"
+    }]
+  },
+  {
+    "code" : "82514-1",
+    "display" : "Mutações detectadas no gene NS5a do genótipo 3 do vírus da hepatite C [Identificador]",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis C virus genotype 3 NS5a gene mutations detected [Identifier]"
+    }]
+  },
+  {
+    "code" : "82381-5",
+    "display" : "Mutações detectadas no gene NS5b do genótipo 1 do vírus da hepatite C [Identificador]",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis C virus genotype 1 NS5b gene mutations detected [Identifier]"
+    }]
+  },
+  {
+    "code" : "5012-0",
+    "display" : "RNA do Vírus da Hepatite C [Presença] na amostra por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis C virus RNA [Presence] in Specimen by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "49605-9",
+    "display" : "RNA do Vírus da Hepatite C [unidades logarítmicas/volume] (carga viral) na amostra, determinado por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis C virus RNA [log units/volume] (viral load) in Specimen by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "106937-6",
+    "display" : "Anticorpo contra o Vírus da Hepatite D [Presença] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis D virus Ab [Presence] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "5200-1",
+    "display" : "Anticorpo contra o Vírus da Hepatite D [Unidades/volume] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis D virus Ab [Units/volume] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "35273-2",
+    "display" : "Anticorpo IgG contra o Vírus da Hepatite D [Presença] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis D virus IgG Ab [Presence] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "49775-0",
+    "display" : "Anticorpo IgG contra o Vírus da Hepatite D [Unidades/volume] no soro, por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis D virus IgG Ab [Units/volume] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "44938-9",
+    "display" : "Anticorpo IgM contra o Vírus da Hepatite D [Presença] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis D virus IgM Ab [Presence] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "44826-6",
+    "display" : "Anticorpo IgM contra o Vírus da Hepatite D [Unidades/volume] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis D virus IgM Ab [Units/volume] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "44754-0",
+    "display" : "Antígeno do Vírus da Hepatite D [Presença] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis D virus Ag [Presence] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "44755-7",
+    "display" : "Antígeno do Vírus da Hepatite D [Unidades/volume] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis D virus Ag [Units/volume] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "7906-1",
+    "display" : "RNA do Vírus da Hepatite D [Presença] no soro ou plasma por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis D virus RNA [Presence] in Serum or Plasma by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "85513-0",
+    "display" : "RNA do Vírus da Hepatite D [unidades logarítmicas/volume] (carga viral) no soro, por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis D virus RNA [log units/volume] (viral load) in Serum by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "58936-6",
+    "display" : "Anticorpo contra o Vírus da Hepatite E [Presença] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis E virus Ab [Presence] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "49776-8",
+    "display" : "Anticorpo contra o Vírus da Hepatite E [Unidades/volume] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis E virus Ab [Units/volume] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "49693-5",
+    "display" : "Anticorpo IgG contra o Vírus da Hepatite E [Presença] no soro por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis E virus IgG Ab [Presence] in Serum by Immunoassay"
+    }]
+  },
+  {
+    "code" : "56513-5",
+    "display" : "Anticorpo IgG contra o Vírus da Hepatite E [Unidades/volume] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis E virus IgG Ab [Units/volume] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "83128-9",
+    "display" : "Anticorpo IgM contra o Vírus da Hepatite E [Presença] no soro ou plasma por imunoensaio",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis E virus IgM Ab [Presence] in Serum or Plasma by Immunoassay"
+    }]
+  },
+  {
+    "code" : "51798-7",
+    "display" : "Anticorpo IgM contra o Vírus da Hepatite E [Unidades/volume] no soro",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis E virus IgM Ab [Units/volume] in Serum"
+    }]
+  },
+  {
+    "code" : "95156-6",
+    "display" : "RNA do Vírus da Hepatite E [Presença] na amostra por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis E virus RNA [Presence] in Specimen by NAA with probe detection"
+    }]
+  },
+  {
+    "code" : "78750-7",
+    "display" : "RNA do Vírus da Hepatite E [unidades logarítmicas/volume] (carga viral) no soro ou plasma por amplificação de ácidos nucleicos com detecção por sonda",
+    "designation" : [{
+      "language" : "en",
+      "value" : "Hepatitis E virus RNA [log units/volume] (viral load) in Serum or Plasma by NAA with probe detection"
     }]
   }]
 }

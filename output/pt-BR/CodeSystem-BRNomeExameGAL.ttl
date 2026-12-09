@@ -11,7 +11,7 @@
   fhir:Resource.language [ fhir:value "pt-BR"] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "generated" ] ;
-     fhir:Narrative.div "<div xml:lang=\"pt-BR\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"pt-BR\"><p class=\"res-header-id\"><b>Narrativa gerada: CodeSystem BRNomeExameGAL</b></p><a name=\"BRNomeExameGAL\"> </a><a name=\"hcBRNomeExameGAL\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Língua: pt-BR</p></div><p>Este case-sensitive sistema de código <code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRNomeExameGAL</code> define o seguinte códigos:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Código</b></td><td><b>Ecrã</b></td></tr><tr><td style=\"white-space:nowrap\">coronavirusnCoV<a name=\"BRNomeExameGAL-coronavirusnCoV\"> </a></td><td>Novo coronavírus (2019-nCoV)</td></tr><tr><td style=\"white-space:nowrap\">COVID<a name=\"BRNomeExameGAL-COVID\"> </a></td><td>COVID-19, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">CVIDGG<a name=\"BRNomeExameGAL-CVIDGG\"> </a></td><td>COVID-19, IgG</td></tr><tr><td style=\"white-space:nowrap\">CVIDGM<a name=\"BRNomeExameGAL-CVIDGM\"> </a></td><td>COVID-19, IgM</td></tr><tr><td style=\"white-space:nowrap\">CHIKBM<a name=\"BRNomeExameGAL-CHIKBM\"> </a></td><td>CHIKUNGUNYA, BIOLOGIA MOLECULAR</td></tr><tr><td style=\"white-space:nowrap\">CHIKG<a name=\"BRNomeExameGAL-CHIKG\"> </a></td><td>CHIKUNGUNYA, IGG</td></tr><tr><td style=\"white-space:nowrap\">CHIKM<a name=\"BRNomeExameGAL-CHIKM\"> </a></td><td>CHIKUNGUNYA, IGM</td></tr><tr><td style=\"white-space:nowrap\">CHIKTR<a name=\"BRNomeExameGAL-CHIKTR\"> </a></td><td>CHIKUNGUNYA, TESTE RAPIDO IGM</td></tr><tr><td style=\"white-space:nowrap\">DENGG<a name=\"BRNomeExameGAL-DENGG\"> </a></td><td>DENGUE IGG</td></tr><tr><td style=\"white-space:nowrap\">DENGM<a name=\"BRNomeExameGAL-DENGM\"> </a></td><td>DENGUE IGM</td></tr><tr><td style=\"white-space:nowrap\">DENGMS<a name=\"BRNomeExameGAL-DENGMS\"> </a></td><td>DENGUE IGM SOROLOGIA</td></tr><tr><td style=\"white-space:nowrap\">DENGTR<a name=\"BRNomeExameGAL-DENGTR\"> </a></td><td>DENGUE TESTE RAPIDO</td></tr><tr><td style=\"white-space:nowrap\">DENAN<a name=\"BRNomeExameGAL-DENAN\"> </a></td><td>DENGUE, DETECCAO DE ANTIGENO NS1</td></tr><tr><td style=\"white-space:nowrap\">FEAMB<a name=\"BRNomeExameGAL-FEAMB\"> </a></td><td>FEBRE AMARELA BIOLOGIA MOLECULAR</td></tr><tr><td style=\"white-space:nowrap\">FEAMM<a name=\"BRNomeExameGAL-FEAMM\"> </a></td><td>FEBRE AMARELA IGM</td></tr><tr><td style=\"white-space:nowrap\">FAEAPV<a name=\"BRNomeExameGAL-FAEAPV\"> </a></td><td>FEBRE AMARELA, EVENTO ADVERSO POS VACINAL/EAPV</td></tr><tr><td style=\"white-space:nowrap\">FEAMG<a name=\"BRNomeExameGAL-FEAMG\"> </a></td><td>FEBRE AMARELA, IGG</td></tr><tr><td style=\"white-space:nowrap\">FAIMIG<a name=\"BRNomeExameGAL-FAIMIG\"> </a></td><td>FEBRE AMARELA, TESTE RAPIDO IGM/IGG</td></tr><tr><td style=\"white-space:nowrap\">PEQARB<a name=\"BRNomeExameGAL-PEQARB\"> </a></td><td>PESQUISA DE ARBOVIRUS</td></tr><tr><td style=\"white-space:nowrap\">PEQZDC<a name=\"BRNomeExameGAL-PEQZDC\"> </a></td><td>PESQUSA DE ARBOVIRUS (ZDC)</td></tr><tr><td style=\"white-space:nowrap\">ZIKABM<a name=\"BRNomeExameGAL-ZIKABM\"> </a></td><td>ZIKA BIOLOGIA MOLECULAR</td></tr><tr><td style=\"white-space:nowrap\">ZIKAGG<a name=\"BRNomeExameGAL-ZIKAGG\"> </a></td><td>ZIKA IGG</td></tr><tr><td style=\"white-space:nowrap\">ZIKAGM<a name=\"BRNomeExameGAL-ZIKAGM\"> </a></td><td>ZIKA IGM</td></tr><tr><td style=\"white-space:nowrap\">ZIKATR<a name=\"BRNomeExameGAL-ZIKATR\"> </a></td><td>ZIKA TESTE RAPIDO IGG E IGM</td></tr><tr><td style=\"white-space:nowrap\">FENLB<a name=\"BRNomeExameGAL-FENLB\"> </a></td><td>Febre do Nilo Ocidental, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">FENLG<a name=\"BRNomeExameGAL-FENLG\"> </a></td><td>Febre do Nilo Ocidental, IgG</td></tr><tr><td style=\"white-space:nowrap\">FENLM<a name=\"BRNomeExameGAL-FENLM\"> </a></td><td>Febre do Nilo Ocidental, IgM</td></tr><tr><td style=\"white-space:nowrap\">MAYBIO<a name=\"BRNomeExameGAL-MAYBIO\"> </a></td><td>Mayaro, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">MAYIGG<a name=\"BRNomeExameGAL-MAYIGG\"> </a></td><td>Mayaro, IgG</td></tr><tr><td style=\"white-space:nowrap\">MAYIGM<a name=\"BRNomeExameGAL-MAYIGM\"> </a></td><td>Mayaro, IgM</td></tr><tr><td style=\"white-space:nowrap\">OROBIO<a name=\"BRNomeExameGAL-OROBIO\"> </a></td><td>Oropouche, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">OROIGG<a name=\"BRNomeExameGAL-OROIGG\"> </a></td><td>Oropouche, IgG</td></tr><tr><td style=\"white-space:nowrap\">OROIGM<a name=\"BRNomeExameGAL-OROIGM\"> </a></td><td>Oropouche, IgM</td></tr><tr><td style=\"white-space:nowrap\">DENGB<a name=\"BRNomeExameGAL-DENGB\"> </a></td><td>DENGUE, BIOLOGIA MOLECULAR</td></tr><tr><td style=\"white-space:nowrap\">INFSAZ<a name=\"BRNomeExameGAL-INFSAZ\"> </a></td><td>Influenza</td></tr><tr><td style=\"white-space:nowrap\">RUBBM<a name=\"BRNomeExameGAL-RUBBM\"> </a></td><td>Rubéola, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">RUBG<a name=\"BRNomeExameGAL-RUBG\"> </a></td><td>Rubéola, IgG</td></tr><tr><td style=\"white-space:nowrap\">RUBM<a name=\"BRNomeExameGAL-RUBM\"> </a></td><td>Rubéola, IgM</td></tr><tr><td style=\"white-space:nowrap\">SARBM<a name=\"BRNomeExameGAL-SARBM\"> </a></td><td>Sarampo, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">SARG<a name=\"BRNomeExameGAL-SARG\"> </a></td><td>Sarampo, IgG</td></tr><tr><td style=\"white-space:nowrap\">SARM<a name=\"BRNomeExameGAL-SARM\"> </a></td><td>Sarampo, IgM</td></tr><tr><td style=\"white-space:nowrap\">VARBIO<a name=\"BRNomeExameGAL-VARBIO\"> </a></td><td>Varicela, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">VARIG<a name=\"BRNomeExameGAL-VARIG\"> </a></td><td>Varicela, IgG</td></tr><tr><td style=\"white-space:nowrap\">VARIM<a name=\"BRNomeExameGAL-VARIM\"> </a></td><td>Varicela, IgM</td></tr><tr><td style=\"white-space:nowrap\">VARIOL<a name=\"BRNomeExameGAL-VARIOL\"> </a></td><td>Varíola</td></tr><tr><td style=\"white-space:nowrap\">VARZOS<a name=\"BRNomeExameGAL-VARZOS\"> </a></td><td>Varicela Zoster, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">VRSRT<a name=\"BRNomeExameGAL-VRSRT\"> </a></td><td>Vírus Respiratórios</td></tr><tr><td style=\"white-space:nowrap\">BORDT<a name=\"BRNomeExameGAL-BORDT\"> </a></td><td>Bordetella</td></tr><tr><td style=\"white-space:nowrap\">BORID<a name=\"BRNomeExameGAL-BORID\"> </a></td><td>Bordetella, Identificação</td></tr><tr><td style=\"white-space:nowrap\">COQBM<a name=\"BRNomeExameGAL-COQBM\"> </a></td><td>Coqueluche, Detecção de Bordetella pertussis</td></tr><tr><td style=\"white-space:nowrap\">COQCU<a name=\"BRNomeExameGAL-COQCU\"> </a></td><td>Coqueluche, Detecção de Bordetella pertussis</td></tr><tr><td style=\"white-space:nowrap\">BORDTA<a name=\"BRNomeExameGAL-BORDTA\"> </a></td><td>Coqueluche, IgA</td></tr><tr><td style=\"white-space:nowrap\">BORDTG<a name=\"BRNomeExameGAL-BORDTG\"> </a></td><td>Coqueluche, IgG</td></tr><tr><td style=\"white-space:nowrap\">COQGRT<a name=\"BRNomeExameGAL-COQGRT\"> </a></td><td>Coqueluche, Pesquisa de Genes de Resistência</td></tr><tr><td style=\"white-space:nowrap\">COQSR<a name=\"BRNomeExameGAL-COQSR\"> </a></td><td>Coqueluche, Sorologia</td></tr><tr><td style=\"white-space:nowrap\">DIFCU<a name=\"BRNomeExameGAL-DIFCU\"> </a></td><td>Difteria, Cultura</td></tr><tr><td style=\"white-space:nowrap\">DIFGEN<a name=\"BRNomeExameGAL-DIFGEN\"> </a></td><td>Difteria, Pesquisa de genes</td></tr><tr><td style=\"white-space:nowrap\">COCUL<a name=\"BRNomeExameGAL-COCUL\"> </a></td><td>Cólera</td></tr><tr><td style=\"white-space:nowrap\">COLBM<a name=\"BRNomeExameGAL-COLBM\"> </a></td><td>Cólera, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">COTSA<a name=\"BRNomeExameGAL-COTSA\"> </a></td><td>Cólera, Teste de Sensibilidade</td></tr></table></div>"
+     fhir:Narrative.div "<div xml:lang=\"pt-BR\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"pt-BR\"><p class=\"res-header-id\"><b>Narrativa gerada: CodeSystem BRNomeExameGAL</b></p><a name=\"BRNomeExameGAL\"> </a><a name=\"hcBRNomeExameGAL\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Língua: pt-BR</p></div><p>Este case-sensitive sistema de código <code>http://www.saude.gov.br/fhir/r4/CodeSystem/BRNomeExameGAL</code> define o seguinte códigos:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Código</b></td><td><b>Ecrã</b></td></tr><tr><td style=\"white-space:nowrap\">coronavirusnCoV<a name=\"BRNomeExameGAL-coronavirusnCoV\"> </a></td><td>Novo coronavírus (2019-nCoV)</td></tr><tr><td style=\"white-space:nowrap\">COVID<a name=\"BRNomeExameGAL-COVID\"> </a></td><td>COVID-19, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">CVIDGG<a name=\"BRNomeExameGAL-CVIDGG\"> </a></td><td>COVID-19, IgG</td></tr><tr><td style=\"white-space:nowrap\">CVIDGM<a name=\"BRNomeExameGAL-CVIDGM\"> </a></td><td>COVID-19, IgM</td></tr><tr><td style=\"white-space:nowrap\">CHIKBM<a name=\"BRNomeExameGAL-CHIKBM\"> </a></td><td>CHIKUNGUNYA, BIOLOGIA MOLECULAR</td></tr><tr><td style=\"white-space:nowrap\">CHIKG<a name=\"BRNomeExameGAL-CHIKG\"> </a></td><td>CHIKUNGUNYA, IGG</td></tr><tr><td style=\"white-space:nowrap\">CHIKM<a name=\"BRNomeExameGAL-CHIKM\"> </a></td><td>CHIKUNGUNYA, IGM</td></tr><tr><td style=\"white-space:nowrap\">CHIKTR<a name=\"BRNomeExameGAL-CHIKTR\"> </a></td><td>CHIKUNGUNYA, TESTE RAPIDO IGM</td></tr><tr><td style=\"white-space:nowrap\">DENGG<a name=\"BRNomeExameGAL-DENGG\"> </a></td><td>DENGUE IGG</td></tr><tr><td style=\"white-space:nowrap\">DENGM<a name=\"BRNomeExameGAL-DENGM\"> </a></td><td>DENGUE IGM</td></tr><tr><td style=\"white-space:nowrap\">DENGMS<a name=\"BRNomeExameGAL-DENGMS\"> </a></td><td>DENGUE IGM SOROLOGIA</td></tr><tr><td style=\"white-space:nowrap\">DENGTR<a name=\"BRNomeExameGAL-DENGTR\"> </a></td><td>DENGUE TESTE RAPIDO</td></tr><tr><td style=\"white-space:nowrap\">DENAN<a name=\"BRNomeExameGAL-DENAN\"> </a></td><td>DENGUE, DETECCAO DE ANTIGENO NS1</td></tr><tr><td style=\"white-space:nowrap\">FEAMB<a name=\"BRNomeExameGAL-FEAMB\"> </a></td><td>FEBRE AMARELA BIOLOGIA MOLECULAR</td></tr><tr><td style=\"white-space:nowrap\">FEAMM<a name=\"BRNomeExameGAL-FEAMM\"> </a></td><td>FEBRE AMARELA IGM</td></tr><tr><td style=\"white-space:nowrap\">FAEAPV<a name=\"BRNomeExameGAL-FAEAPV\"> </a></td><td>FEBRE AMARELA, EVENTO ADVERSO POS VACINAL/EAPV</td></tr><tr><td style=\"white-space:nowrap\">FEAMG<a name=\"BRNomeExameGAL-FEAMG\"> </a></td><td>FEBRE AMARELA, IGG</td></tr><tr><td style=\"white-space:nowrap\">FAIMIG<a name=\"BRNomeExameGAL-FAIMIG\"> </a></td><td>FEBRE AMARELA, TESTE RAPIDO IGM/IGG</td></tr><tr><td style=\"white-space:nowrap\">PEQARB<a name=\"BRNomeExameGAL-PEQARB\"> </a></td><td>PESQUISA DE ARBOVIRUS</td></tr><tr><td style=\"white-space:nowrap\">PEQZDC<a name=\"BRNomeExameGAL-PEQZDC\"> </a></td><td>PESQUSA DE ARBOVIRUS (ZDC)</td></tr><tr><td style=\"white-space:nowrap\">ZIKABM<a name=\"BRNomeExameGAL-ZIKABM\"> </a></td><td>ZIKA BIOLOGIA MOLECULAR</td></tr><tr><td style=\"white-space:nowrap\">ZIKAGG<a name=\"BRNomeExameGAL-ZIKAGG\"> </a></td><td>ZIKA IGG</td></tr><tr><td style=\"white-space:nowrap\">ZIKAGM<a name=\"BRNomeExameGAL-ZIKAGM\"> </a></td><td>ZIKA IGM</td></tr><tr><td style=\"white-space:nowrap\">ZIKATR<a name=\"BRNomeExameGAL-ZIKATR\"> </a></td><td>ZIKA TESTE RAPIDO IGG E IGM</td></tr><tr><td style=\"white-space:nowrap\">FENLB<a name=\"BRNomeExameGAL-FENLB\"> </a></td><td>Febre do Nilo Ocidental, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">FENLG<a name=\"BRNomeExameGAL-FENLG\"> </a></td><td>Febre do Nilo Ocidental, IgG</td></tr><tr><td style=\"white-space:nowrap\">FENLM<a name=\"BRNomeExameGAL-FENLM\"> </a></td><td>Febre do Nilo Ocidental, IgM</td></tr><tr><td style=\"white-space:nowrap\">MAYBIO<a name=\"BRNomeExameGAL-MAYBIO\"> </a></td><td>Mayaro, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">MAYIGG<a name=\"BRNomeExameGAL-MAYIGG\"> </a></td><td>Mayaro, IgG</td></tr><tr><td style=\"white-space:nowrap\">MAYIGM<a name=\"BRNomeExameGAL-MAYIGM\"> </a></td><td>Mayaro, IgM</td></tr><tr><td style=\"white-space:nowrap\">OROBIO<a name=\"BRNomeExameGAL-OROBIO\"> </a></td><td>Oropouche, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">OROIGG<a name=\"BRNomeExameGAL-OROIGG\"> </a></td><td>Oropouche, IgG</td></tr><tr><td style=\"white-space:nowrap\">OROIGM<a name=\"BRNomeExameGAL-OROIGM\"> </a></td><td>Oropouche, IgM</td></tr><tr><td style=\"white-space:nowrap\">DENGB<a name=\"BRNomeExameGAL-DENGB\"> </a></td><td>DENGUE, BIOLOGIA MOLECULAR</td></tr><tr><td style=\"white-space:nowrap\">INFSAZ<a name=\"BRNomeExameGAL-INFSAZ\"> </a></td><td>Influenza</td></tr><tr><td style=\"white-space:nowrap\">RUBBM<a name=\"BRNomeExameGAL-RUBBM\"> </a></td><td>Rubéola, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">RUBG<a name=\"BRNomeExameGAL-RUBG\"> </a></td><td>Rubéola, IgG</td></tr><tr><td style=\"white-space:nowrap\">RUBM<a name=\"BRNomeExameGAL-RUBM\"> </a></td><td>Rubéola, IgM</td></tr><tr><td style=\"white-space:nowrap\">SARBM<a name=\"BRNomeExameGAL-SARBM\"> </a></td><td>Sarampo, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">SARG<a name=\"BRNomeExameGAL-SARG\"> </a></td><td>Sarampo, IgG</td></tr><tr><td style=\"white-space:nowrap\">SARM<a name=\"BRNomeExameGAL-SARM\"> </a></td><td>Sarampo, IgM</td></tr><tr><td style=\"white-space:nowrap\">VARBIO<a name=\"BRNomeExameGAL-VARBIO\"> </a></td><td>Varicela, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">VARIG<a name=\"BRNomeExameGAL-VARIG\"> </a></td><td>Varicela, IgG</td></tr><tr><td style=\"white-space:nowrap\">VARIM<a name=\"BRNomeExameGAL-VARIM\"> </a></td><td>Varicela, IgM</td></tr><tr><td style=\"white-space:nowrap\">VARIOL<a name=\"BRNomeExameGAL-VARIOL\"> </a></td><td>Varíola</td></tr><tr><td style=\"white-space:nowrap\">VARZOS<a name=\"BRNomeExameGAL-VARZOS\"> </a></td><td>Varicela Zoster, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">VRSRT<a name=\"BRNomeExameGAL-VRSRT\"> </a></td><td>Vírus Respiratórios</td></tr><tr><td style=\"white-space:nowrap\">BORDT<a name=\"BRNomeExameGAL-BORDT\"> </a></td><td>Bordetella</td></tr><tr><td style=\"white-space:nowrap\">BORID<a name=\"BRNomeExameGAL-BORID\"> </a></td><td>Bordetella, Identificação</td></tr><tr><td style=\"white-space:nowrap\">COQBM<a name=\"BRNomeExameGAL-COQBM\"> </a></td><td>Coqueluche, Detecção de Bordetella pertussis</td></tr><tr><td style=\"white-space:nowrap\">COQCU<a name=\"BRNomeExameGAL-COQCU\"> </a></td><td>Coqueluche, Detecção de Bordetella pertussis</td></tr><tr><td style=\"white-space:nowrap\">BORDTA<a name=\"BRNomeExameGAL-BORDTA\"> </a></td><td>Coqueluche, IgA</td></tr><tr><td style=\"white-space:nowrap\">BORDTG<a name=\"BRNomeExameGAL-BORDTG\"> </a></td><td>Coqueluche, IgG</td></tr><tr><td style=\"white-space:nowrap\">COQGRT<a name=\"BRNomeExameGAL-COQGRT\"> </a></td><td>Coqueluche, Pesquisa de Genes de Resistência</td></tr><tr><td style=\"white-space:nowrap\">COQSR<a name=\"BRNomeExameGAL-COQSR\"> </a></td><td>Coqueluche, Sorologia</td></tr><tr><td style=\"white-space:nowrap\">DIFCU<a name=\"BRNomeExameGAL-DIFCU\"> </a></td><td>Difteria, Cultura</td></tr><tr><td style=\"white-space:nowrap\">DIFGEN<a name=\"BRNomeExameGAL-DIFGEN\"> </a></td><td>Difteria, Pesquisa de genes</td></tr><tr><td style=\"white-space:nowrap\">COCUL<a name=\"BRNomeExameGAL-COCUL\"> </a></td><td>Cólera</td></tr><tr><td style=\"white-space:nowrap\">COLBM<a name=\"BRNomeExameGAL-COLBM\"> </a></td><td>Cólera, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">COTSA<a name=\"BRNomeExameGAL-COTSA\"> </a></td><td>Cólera, Teste de Sensibilidade</td></tr><tr><td style=\"white-space:nowrap\">HEAAG<a name=\"BRNomeExameGAL-HEAAG\"> </a></td><td>Hepatite A, Anti HAV - IgG</td></tr><tr><td style=\"white-space:nowrap\">HEAAM<a name=\"BRNomeExameGAL-HEAAM\"> </a></td><td>Hepatite A, Anti HAV - IgM</td></tr><tr><td style=\"white-space:nowrap\">HEAAT<a name=\"BRNomeExameGAL-HEAAT\"> </a></td><td>Hepatite A, Anti HAV - Total</td></tr><tr><td style=\"white-space:nowrap\">HEAAB<a name=\"BRNomeExameGAL-HEAAB\"> </a></td><td>Hepatite A, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">GENHAV<a name=\"BRNomeExameGAL-GENHAV\"> </a></td><td>Hepatite A, genotipagem de HAV</td></tr><tr><td style=\"white-space:nowrap\">HEAQT<a name=\"BRNomeExameGAL-HEAQT\"> </a></td><td>Hepatite A, pesquisa quantitativa do RNA HAV</td></tr><tr><td style=\"white-space:nowrap\">HEBGG<a name=\"BRNomeExameGAL-HEBGG\"> </a></td><td>Hepatite B, Anti HBc - IgG</td></tr><tr><td style=\"white-space:nowrap\">HEBGM<a name=\"BRNomeExameGAL-HEBGM\"> </a></td><td>Hepatite B, Anti HBc - IgM</td></tr><tr><td style=\"white-space:nowrap\">HEBTO<a name=\"BRNomeExameGAL-HEBTO\"> </a></td><td>Hepatite B, Anti HBc Total</td></tr><tr><td style=\"white-space:nowrap\">HEBBE<a name=\"BRNomeExameGAL-HEBBE\"> </a></td><td>Hepatite B, Anti HBe</td></tr><tr><td style=\"white-space:nowrap\">HEBBS<a name=\"BRNomeExameGAL-HEBBS\"> </a></td><td>Hepatite B, Anti HBs</td></tr><tr><td style=\"white-space:nowrap\">HEGHBV<a name=\"BRNomeExameGAL-HEGHBV\"> </a></td><td>Hepatite B, Genotipagem de HBV</td></tr><tr><td style=\"white-space:nowrap\">HEBEA<a name=\"BRNomeExameGAL-HEBEA\"> </a></td><td>Hepatite B, HBeAg</td></tr><tr><td style=\"white-space:nowrap\">HEBSA<a name=\"BRNomeExameGAL-HEBSA\"> </a></td><td>Hepatite B, HBsAg</td></tr><tr><td style=\"white-space:nowrap\">MRHBV<a name=\"BRNomeExameGAL-MRHBV\"> </a></td><td>Hepatite B, Mutação de Resistência às Drogas</td></tr><tr><td style=\"white-space:nowrap\">HEBQT<a name=\"BRNomeExameGAL-HEBQT\"> </a></td><td>Hepatite B, Pesquisa quantitativa do DNA HBV</td></tr><tr><td style=\"white-space:nowrap\">GENHCV<a name=\"BRNomeExameGAL-GENHCV\"> </a></td><td>Genotipagem do vírus da hepatite C (VHC)</td></tr><tr><td style=\"white-space:nowrap\">HECCV<a name=\"BRNomeExameGAL-HECCV\"> </a></td><td>Hepatite C, Anti HCV</td></tr><tr><td style=\"white-space:nowrap\">HECAVI<a name=\"BRNomeExameGAL-HECAVI\"> </a></td><td>Hepatite C, Anti-HCV Avidez</td></tr><tr><td style=\"white-space:nowrap\">HECQT<a name=\"BRNomeExameGAL-HECQT\"> </a></td><td>Hepatite C, Pesquisa quantitativa do RNA HCV</td></tr><tr><td style=\"white-space:nowrap\">HEDDG<a name=\"BRNomeExameGAL-HEDDG\"> </a></td><td>Hepatite D, Anti HDV -IgG</td></tr><tr><td style=\"white-space:nowrap\">HEDDM<a name=\"BRNomeExameGAL-HEDDM\"> </a></td><td>Hepatite D, Anti HDV -IgM</td></tr><tr><td style=\"white-space:nowrap\">HEDDT<a name=\"BRNomeExameGAL-HEDDT\"> </a></td><td>Hepatite D, Anti HDV Total</td></tr><tr><td style=\"white-space:nowrap\">HEDDB<a name=\"BRNomeExameGAL-HEDDB\"> </a></td><td>Hepatite D, Biologia Molecular</td></tr><tr><td style=\"white-space:nowrap\">HEDQT<a name=\"BRNomeExameGAL-HEDQT\"> </a></td><td>Hepatite D, pesquisa quantitativa do RNA HDV</td></tr><tr><td style=\"white-space:nowrap\">HEEGG<a name=\"BRNomeExameGAL-HEEGG\"> </a></td><td>Hepatite E, Anti HEV - IgG</td></tr><tr><td style=\"white-space:nowrap\">HEEGM<a name=\"BRNomeExameGAL-HEEGM\"> </a></td><td>Hepatite E, Anti HEV - IgM</td></tr><tr><td style=\"white-space:nowrap\">HEEHV<a name=\"BRNomeExameGAL-HEEHV\"> </a></td><td>Hepatite E, HEV</td></tr><tr><td style=\"white-space:nowrap\">HEEQT<a name=\"BRNomeExameGAL-HEEQT\"> </a></td><td>Hepatite E, pesquisa quantitativa do RNA HEV</td></tr><tr><td style=\"white-space:nowrap\">HIV<a name=\"BRNomeExameGAL-HIV\"> </a></td><td>HIV</td></tr><tr><td style=\"white-space:nowrap\">HIVSOR<a name=\"BRNomeExameGAL-HIVSOR\"> </a></td><td>HIV - Sorologia</td></tr><tr><td style=\"white-space:nowrap\">HIVTRI<a name=\"BRNomeExameGAL-HIVTRI\"> </a></td><td>HIV Teste Rápido 1</td></tr><tr><td style=\"white-space:nowrap\">HIVTII<a name=\"BRNomeExameGAL-HIVTII\"> </a></td><td>HIV Teste Rápido 2</td></tr></table></div>"
   ] ;
   fhir:CodeSystem.url [ fhir:value "http://www.saude.gov.br/fhir/r4/CodeSystem/BRNomeExameGAL"] ;
   fhir:CodeSystem.version [ fhir:value "1.0.0"] ;
@@ -285,6 +285,138 @@
      fhir:index -1 ;
      fhir:CodeSystem.concept.code [ fhir:value "COTSA" ] ;
      fhir:CodeSystem.concept.display [ fhir:value "Cólera, Teste de Sensibilidade" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEAAG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite A, Anti HAV - IgG" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEAAM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite A, Anti HAV - IgM" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEAAT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite A, Anti HAV - Total" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEAAB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite A, Biologia Molecular" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GENHAV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite A, genotipagem de HAV" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEAQT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite A, pesquisa quantitativa do RNA HAV" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEBGG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite B, Anti HBc - IgG" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEBGM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite B, Anti HBc - IgM" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEBTO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite B, Anti HBc Total" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEBBE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite B, Anti HBe" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEBBS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite B, Anti HBs" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEGHBV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite B, Genotipagem de HBV" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEBEA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite B, HBeAg" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEBSA" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite B, HBsAg" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MRHBV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite B, Mutação de Resistência às Drogas" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEBQT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite B, Pesquisa quantitativa do DNA HBV" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "GENHCV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Genotipagem do vírus da hepatite C (VHC)" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HECCV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite C, Anti HCV" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HECAVI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite C, Anti-HCV Avidez" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HECQT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite C, Pesquisa quantitativa do RNA HCV" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEDDG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite D, Anti HDV -IgG" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEDDM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite D, Anti HDV -IgM" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEDDT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite D, Anti HDV Total" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEDDB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite D, Biologia Molecular" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEDQT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite D, pesquisa quantitativa do RNA HDV" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEEGG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite E, Anti HEV - IgG" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEEGM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite E, Anti HEV - IgM" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEEHV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite E, HEV" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HEEQT" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hepatite E, pesquisa quantitativa do RNA HEV" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HIV" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "HIV" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HIVSOR" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "HIV - Sorologia" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HIVTRI" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "HIV Teste Rápido 1" ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HIVTII" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "HIV Teste Rápido 2" ]
   ] .
 
 # - ontology header ------------------------------------------------------------

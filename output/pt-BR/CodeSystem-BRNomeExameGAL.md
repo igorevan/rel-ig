@@ -286,6 +286,138 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   {
     "code" : "COTSA",
     "display" : "Cólera, Teste de Sensibilidade"
+  },
+  {
+    "code" : "HEAAG",
+    "display" : "Hepatite A, Anti HAV - IgG"
+  },
+  {
+    "code" : "HEAAM",
+    "display" : "Hepatite A, Anti HAV - IgM"
+  },
+  {
+    "code" : "HEAAT",
+    "display" : "Hepatite A, Anti HAV - Total"
+  },
+  {
+    "code" : "HEAAB",
+    "display" : "Hepatite A, Biologia Molecular"
+  },
+  {
+    "code" : "GENHAV",
+    "display" : "Hepatite A, genotipagem de HAV"
+  },
+  {
+    "code" : "HEAQT",
+    "display" : "Hepatite A, pesquisa quantitativa do RNA HAV"
+  },
+  {
+    "code" : "HEBGG",
+    "display" : "Hepatite B, Anti HBc - IgG"
+  },
+  {
+    "code" : "HEBGM",
+    "display" : "Hepatite B, Anti HBc - IgM"
+  },
+  {
+    "code" : "HEBTO",
+    "display" : "Hepatite B, Anti HBc Total"
+  },
+  {
+    "code" : "HEBBE",
+    "display" : "Hepatite B, Anti HBe"
+  },
+  {
+    "code" : "HEBBS",
+    "display" : "Hepatite B, Anti HBs"
+  },
+  {
+    "code" : "HEGHBV",
+    "display" : "Hepatite B, Genotipagem de HBV"
+  },
+  {
+    "code" : "HEBEA",
+    "display" : "Hepatite B, HBeAg"
+  },
+  {
+    "code" : "HEBSA",
+    "display" : "Hepatite B, HBsAg"
+  },
+  {
+    "code" : "MRHBV",
+    "display" : "Hepatite B, Mutação de Resistência às Drogas"
+  },
+  {
+    "code" : "HEBQT",
+    "display" : "Hepatite B, Pesquisa quantitativa do DNA HBV"
+  },
+  {
+    "code" : "GENHCV",
+    "display" : "Genotipagem do vírus da hepatite C (VHC)"
+  },
+  {
+    "code" : "HECCV",
+    "display" : "Hepatite C, Anti HCV"
+  },
+  {
+    "code" : "HECAVI",
+    "display" : "Hepatite C, Anti-HCV Avidez"
+  },
+  {
+    "code" : "HECQT",
+    "display" : "Hepatite C, Pesquisa quantitativa do RNA HCV"
+  },
+  {
+    "code" : "HEDDG",
+    "display" : "Hepatite D, Anti HDV -IgG"
+  },
+  {
+    "code" : "HEDDM",
+    "display" : "Hepatite D, Anti HDV -IgM"
+  },
+  {
+    "code" : "HEDDT",
+    "display" : "Hepatite D, Anti HDV Total"
+  },
+  {
+    "code" : "HEDDB",
+    "display" : "Hepatite D, Biologia Molecular"
+  },
+  {
+    "code" : "HEDQT",
+    "display" : "Hepatite D, pesquisa quantitativa do RNA HDV"
+  },
+  {
+    "code" : "HEEGG",
+    "display" : "Hepatite E, Anti HEV - IgG"
+  },
+  {
+    "code" : "HEEGM",
+    "display" : "Hepatite E, Anti HEV - IgM"
+  },
+  {
+    "code" : "HEEHV",
+    "display" : "Hepatite E, HEV"
+  },
+  {
+    "code" : "HEEQT",
+    "display" : "Hepatite E, pesquisa quantitativa do RNA HEV"
+  },
+  {
+    "code" : "HIV",
+    "display" : "HIV"
+  },
+  {
+    "code" : "HIVSOR",
+    "display" : "HIV - Sorologia"
+  },
+  {
+    "code" : "HIVTRI",
+    "display" : "HIV Teste Rápido 1"
+  },
+  {
+    "code" : "HIVTII",
+    "display" : "HIV Teste Rápido 2"
   }]
 }
 
