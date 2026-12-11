@@ -15,7 +15,7 @@
   "title" : "Guia de Implementação do Resultado de Exame Laboratorial (REL) da RNDS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-11T09:34:27-03:00",
+  "date" : "2026-12-11T11:12:59-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
@@ -912,6 +912,11 @@
       "page" : [{
         "nameUrl" : "index.html",
         "title" : "Principal",
+        "generation" : "html"
+      },
+      {
+        "nameUrl" : "abstract.html",
+        "title" : "Abstract",
         "generation" : "html"
       },
       {
