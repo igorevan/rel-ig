@@ -182,8 +182,8 @@
     "uses" : {
     },
     "StructureDefinition-BRCondicaoSaude.html" : "Condição de Saúde",
-    "StructureDefinition-BRAmostraBiologica-1.0.html" : "Amostra Biológica",
     "StructureDefinition-BRResultadoExameLaboratorial-3.2.1.html" : "Resultado de Exame Laboratorial",
+    "StructureDefinition-BRAmostraBiologica-1.0.html" : "Amostra Biológica",
     "StructureDefinition-BRDiagnosticoLaboratorioClinico-3.2.1.html" : "Diagnóstico em Laboratório Clínico"
   },
   {
@@ -199,8 +199,8 @@
     "uses" : {
     },
     "StructureDefinition-BRCondicaoSaude.html" : "Condição de Saúde",
-    "StructureDefinition-BRAmostraBiologica-1.0.html" : "Amostra Biológica",
     "StructureDefinition-BRResultadoExameLaboratorial-3.2.1.html" : "Resultado de Exame Laboratorial",
+    "StructureDefinition-BRAmostraBiologica-1.0.html" : "Amostra Biológica",
     "StructureDefinition-BRDiagnosticoLaboratorioClinico-3.2.1.html" : "Diagnóstico em Laboratório Clínico"
   },
   {
@@ -216,8 +216,8 @@
     "uses" : {
     },
     "StructureDefinition-BRCondicaoSaude.html" : "Condição de Saúde",
-    "StructureDefinition-BRAmostraBiologica-1.0.html" : "Amostra Biológica",
     "StructureDefinition-BRResultadoExameLaboratorial-3.2.1.html" : "Resultado de Exame Laboratorial",
+    "StructureDefinition-BRAmostraBiologica-1.0.html" : "Amostra Biológica",
     "StructureDefinition-BRDiagnosticoLaboratorioClinico-3.2.1.html" : "Diagnóstico em Laboratório Clínico"
   },
   {
